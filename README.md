@@ -29,7 +29,7 @@ Con il comando
 
 ```./rinomina.py -h```
 
-ottieni le opzioni:
+ottieni il menu delle opzioni:
 
   <span style="color:fff8c4">-h, --help</spam>
  
