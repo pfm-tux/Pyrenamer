@@ -27,7 +27,9 @@ Esegui il file nella cartella.
 
 Con il comando
 
-```./rinomina.py -h```
+```bash
+./rinomina.py -h
+```
 
 ottieni il menu delle opzioni:
 
