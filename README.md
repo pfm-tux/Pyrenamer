@@ -17,7 +17,9 @@ L'estensione di ogni file resta SEMPRE intatta.
 
 Rendilo eseguibile:
 
-```chmod +x rinomina.py```
+```bash
+chmod +x rinomina.py
+```
 
 Esegui il file nella cartella.
 
