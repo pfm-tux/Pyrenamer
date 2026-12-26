@@ -11,6 +11,8 @@ L'estensione di ogni file resta SEMPRE intatta.
 
 ```./rinomina.py . -n foto --ordina data --tutti``` </br>
 
+
+
 Scarica il File .py
 
 Rendilo eseguibile:
