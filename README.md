@@ -13,7 +13,7 @@ L'estensione di ogni file resta SEMPRE intatta.
 
 ---
 
-Scarica il File .py
+<h1>Scarica il File .py</h1>
 
 Rendilo eseguibile:
 
@@ -25,11 +25,11 @@ Esegui il file nella cartella.
  
 
 
-Con il comando:
+Con il comando
 
 ```./rinomina.py -h```
 
-ottieni le opzioni
+ottieni le opzioni:
 
   <span style="color:fff8c4">-h, --help</spam>
  
