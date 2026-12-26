@@ -31,7 +31,7 @@ Con il comando
 
 ottieni le opzioni:
 
-  <span style="color:yellow">-h, --help</spam>
+  <span style="color:fff8c4">-h, --help</spam>
  
    show this help message and exit
  
