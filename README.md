@@ -21,28 +21,48 @@ Rendilo eseguibile:
 
 Esegui il file nella cartella.
 
-con il comando
+---
+ 
+
+
+Con il comando:
 
 ```./rinomina.py -h```
 
 ottieni le opzioni
 
-  -h, --help            show this help message and exit
+  <span style="color:fff8c4">-h, --help</spam>
  
-  -n, --nome NOME       nuovo nome base (es. 'Vacanza')
+   show this help message and exit
  
-  -c, --cifre CIFRE     quante cifre per la numerazione (default: 3 -> 001, 002, ...)
+  <span style="color:fff8c4">-n, --nome NOME</spam>
  
-  -i, --inizio INIZIO   numero di partenza (default: 1)
+   nuovo nome base (es. 'Vacanza')
  
-  -s, --separatore SEPARATORE
-      separatore tra nome e numero (default: '_'; usa '' per nessuno)
+  <span style="color:fff8c4">-c, --cifre CIFRE</spam>
+  
+  quante cifre per la numerazione (default: 3 -> 001, 002, ...)
  
-  -o, --ordina {nome,data}
-      ordine di numerazione: per nome o per data di modifica (default: nome)
+  <span style="color:fff8c4">-i, --inizio</spam>
+  
+  INIZIO   numero di partenza (default: 1)
  
-  -t, --tutti           rinomina TUTTI i file, non solo le foto
+  <span style="color:fff8c4">-s, --separatore SEPARATORE </spam>
+
+  separatore tra nome e numero (default: '_'; usa '' per nessuno)
  
-  -a, --anteprima       mostra cosa verrebbe fatto, senza rinominare nulla
+  <span style="color:fff8c4">-o, --ordina {nome,data}</spam>
+
+  ordine di numerazione: per nome o per data di modifica (default: nome)
  
-  -y, --si              non chiedere conferma
+  <span style="color:fff8c4">-t, --tutti</spam>
+  
+  rinomina TUTTI i file, non solo le foto
+ 
+  <span style="color:fff8c4">-a, --anteprima</spam>
+  
+  mostra cosa verrebbe fatto, senza rinominare nulla
+ 
+  <span style="color:fff8c4">-y, --si</spam>
+  
+  non chiedere conferma
